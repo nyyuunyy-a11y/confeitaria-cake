@@ -1,0 +1,110 @@
+/* FUNDO DO SITE */
+h1 {
+  font-family: 'Courier New';
+}
+body {
+  background-color: #ffeef6; /* rosa pastel suave */
+  font-family: 'Fredoka', cursive;
+  margin: 6;
+}
+
+/* CAIXA PRINCIPAL */
+.container img {
+    width: 270px;
+  }
+.container {
+  width: 600px;
+  min-height: 180px;
+  margin: 20px auto;
+  padding: 15px;
+  border-radius: 10px;
+  
+
+  background-color: #fff9fb; /* rosa pastel bonito */
+  border-radius: 16px;
+  text-align: center;
+
+  box-shadow: 0 6px 15px rgba(255, 231, 231, 0.1);
+}
+
+/* TEXTOS */
+h1 {
+  color: #63565c;
+}
+
+p {
+  color: #77666f;
+}
+
+/* INPUTS */
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+
+  border: none;
+  border-radius: 8px;
+}
+
+/* DATA */
+.birthday {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 25px;
+  
+}
+
+/* BOTÃO */
+button {
+  background-color: #fff6f8;
+  color: rgb(136, 114, 114);
+
+  border: none;
+  padding: 12px;
+  width: 100%;
+
+  border-radius: 8px;
+  cursor: pointer;
+
+  font-weight: bold;
+  font-size: 16px;
+}
+
+button:hover {
+  background-color: #ffd6e2;
+}
+.chuva {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: hidden;
+}
+h3 {
+  color:rgb(87, 73, 77)
+}
+.chuva {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 999;
+}
+
+.bolinho {
+  position: absolute;
+  top: -60px;
+  width: 60px;
+  animation: cair linear forwards;
+}
+
+@keyframes cair {
+  to {
+    transform: translateY(100vh);
+  }
+}

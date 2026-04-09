@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Cadastro Rosa Pastel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+  <img src= "https://i.pinimg.com/originals/49/67/ae/4967ae5ccc1bbab723daadcae17ee37c.gif" alt="Mitsuri" class="Mitsuri">
+  <h1>Criar conta</h1>
+  <p>Do you prefer cupcakes or cake?</p>
+  ...
+</div>
+
+    <input type="text" placeholder="Nome">
+    <input type="text" placeholder="Sobrenome">
+    <input type="text" placeholder="E-mail ou celular">
+    <input type="password" placeholder="Senha">
+
+    <h3>Data de nascimento</h3>
+    <div class="birthday">
+      <select>
+        <option value="9">Dia</option>
+        <!-- Dias de 1 a 31 -->
+        <option>1</option>
+<option>2</option>
+<option>3</option>
+<option>4</option>
+<option>5</option>
+<option>6</option>
+<option>7</option>
+<option>8</option>
+<option>9</option>
+<option>10</option>
+<option>11</option>
+<option>12</option>
+<option>13</option>
+<option>14</option>
+<option>15</option>
+<option>16</option>
+<option>17</option>
+<option>18</option>
+<option>19</option>
+<option>20</option>
+<option>21</option>
+<option>22</option>
+<option>23</option>
+<option>24</option>
+<option>25</option>
+<option>26</option>
+<option>27</option>
+<option>28</option>
+<option>29</option>
+<option>30</option>
+<option>31</option>
+      </select>
+      
+      <select>
+        <option value="">Mês</option>
+        <option>Janeiro</option>
+        <option>Fevereiro</option>
+        <option>Março</option>
+        <option>Abril</option>
+        <option>Maio</option>
+        <option>Junho</option>
+        <option>Julho</option>
+        <option>Agosto</option>
+        <option>Setembro</option>
+        <option>Outubro</option>
+        <option>Novembro</option>
+        <option>Dezembro</option>
+      </select>
+
+      <select>
+        <option value="">Ano</option>
+        <option>2026</option>
+        <option>2025</option>
+        <option>2024</option>
+        <option>2023</option>
+        <!-- Anos 1900 a 2026 -->
+       
+      </select>
+    </div>
+
+    <button>Criar</button>
+
+  </div>
+
+
+</body>
+<div class="chuva"></div>
+
+<script>
+const chuva = document.querySelector('.chuva');
+
+function criarBolinho() {
+  if (!chuva) return;
+
+  const bolinho = document.createElement('img');
+
+  bolinho.src = "https://i.pinimg.com/originals/a5/8a/9f/a58a9f310778e5eaa19380a248988ebb.gif";
+  bolinho.classList.add('bolinho');
+
+  bolinho.style.left = Math.random() * 100 + "vw";
+  bolinho.style.animationDuration = (3 + Math.random() * 5) + "s";
+
+  chuva.appendChild(bolinho);
+
+  setTimeout(() => {
+    bolinho.remove();
+  }, 8000);
+}
+
+setInterval(criarBolinho, 500);
+</script>
+</body>
+<div class="chuva"></div>
+</html>
+<link rel="stylesheet" href="style.css">
+
+<head>
+  
+  <link rel="stylesheet"
+  href="style.css">
+</head>
+<html>
+<head>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script&family=Fredoka&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="chuva"></div>
+
+</body>
+</html>
